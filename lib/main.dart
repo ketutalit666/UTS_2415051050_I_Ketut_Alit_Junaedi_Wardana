@@ -4,7 +4,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import 'config/supabase_config.dart';
 import 'providers/app_providers.dart';
-import 'screens/main_page.dart';
+import 'screens/auth_gate.dart';
 import 'theme/app_theme.dart';
 
 Future<void> main() async {
@@ -28,7 +28,7 @@ class BaliTripApp extends StatelessWidget {
         title: 'BaliTrip',
         debugShowCheckedModeBanner: false,
         theme: AppTheme.lightTheme,
-        home: const MainPage(),
+        home: const AuthGate(),
       ),
     );
   }
